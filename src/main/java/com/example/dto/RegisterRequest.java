@@ -28,4 +28,7 @@ public class RegisterRequest {
     @NotBlank
     private String branchCode;
 
+    @Pattern(regexp = "AUTO|R24|OTHER")
+    private String regulation;
+
 }

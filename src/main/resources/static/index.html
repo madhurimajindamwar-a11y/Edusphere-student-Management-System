@@ -182,7 +182,21 @@
                     <option value="ECE">ECE</option>
                     <option value="CSE">CSE</option>
                     <option value="EEE">EEE</option>
-                    <option value="AIML">AI & ML</option>
+                    <option value="AIML">AI &amp; ML</option>
+                    <option value="AI">Artificial Intelligence</option>
+                    <option value="ECM">Electronics and Computer Engineering</option>
+                    <option value="CSE-DS">CSE – Data Science</option>
+                    <option value="CSE-CS">CSE – Cyber Security</option>
+                    <option value="IT">Information Technology</option>
+                    <option value="CIVIL">Civil Engineering</option>
+                    <option value="MECH">Mechanical Engineering</option>
+                </select>
+
+                <label for="regPlan">Curriculum</label>
+                <select id="regPlan">
+                    <option value="AUTO">Detect from roll number</option>
+                    <option value="R24">AU R24</option>
+                    <option value="OTHER">Other / existing courses</option>
                 </select>
 
                 <label for="regSemester">Semester</label>
@@ -413,6 +427,17 @@
 
             </div>
 
+            <div class="plan-bar">
+                <div aria-live="polite"><strong id="planSummary"></strong>
+                    <p id="planNote"></p></div>
+                <label>Curriculum
+                    <select id="planSelect">
+                        <option value="AUTO">Automatic</option>
+                        <option value="R24">AU R24</option>
+                        <option value="OTHER">Existing courses</option>
+                    </select>
+                </label>
+            </div>
             <div class="course-grid" id="courseContainer">
 
             </div>

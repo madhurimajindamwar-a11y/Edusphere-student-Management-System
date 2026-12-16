@@ -19,6 +19,9 @@ public class DataInitializer implements CommandLineRunner {
     @Override
     public void run(String... args) {
 
+        addBranch("ECM", "Electronics and Computer Engineering");
+        addBranch("CSE-DS", "Computer Science and Engineering (Data Science)");
+        addBranch("CSE-CS", "Computer Science and Engineering (Cyber Security)");
         addBranch("CSE", "Computer Science and Engineering");
         addBranch("ECE", "Electronics and Communication Engineering");
         addBranch("EEE", "Electrical and Electronics Engineering");

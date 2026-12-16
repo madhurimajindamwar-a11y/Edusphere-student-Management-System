@@ -42,3 +42,10 @@ data/
 .vscode/
 *.iml
 *.log
+
+# Local migration files
+/.edusphere-r24*/
+*.java.bak
+/Edusphere_R24.sh
+/EduSphere_R24.*
+/AuR24.java

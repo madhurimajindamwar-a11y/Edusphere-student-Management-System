@@ -1,0 +1,358 @@
+branch	semester	code	title	credits	options
+AI	1	EMI1101	Linear Algebra and Calculus	4	
+AI	1	EMD1X06	Engineering Chemistry	4	
+AI	1	EMI1X04	Basic Electrical and Electronics Engineering	3	
+AI	1	EMA1102	Programming in C	4	
+AI	1	EAE1X23	Effective Communication Skills	1	
+AI	1	EVA1121	Joy of Engineering-I	3	
+AI	1	ESE1125	Data Analytics Practices	1	
+AIML	1	EMI1101	Linear Algebra and Calculus	4	
+AIML	1	EMD1X06	Engineering Chemistry	4	
+AIML	1	EMI1X04	Basic Electrical and Electronics Engineering	3	
+AIML	1	EMA1102	Programming in C	4	
+AIML	1	EAE1X23	Effective Communication Skills	1	
+AIML	1	EVA1121	Joy of Engineering-I	3	
+AIML	1	ESE1125	Data Analytics Practices	1	
+AI	2	EMI1201	Ordinary Differential Equations and Numerical Techniques	4	
+AI	2	EMD1X07	Engineering Physics	4	
+AI	2	EMA1204	Data Structures	4	
+AI	2	EAE1X02	Empowering with English Language Skills	3	
+AI	2	EVA1221	Joy of Engineering-II	3	
+AI	2	EMA1224	Introduction to Generative AI	2	
+AIML	2	EMI1201	Ordinary Differential Equations and Numerical Techniques	4	
+AIML	2	EMD1X07	Engineering Physics	4	
+AIML	2	EMA1204	Data Structures	4	
+AIML	2	EAE1X02	Empowering with English Language Skills	3	
+AIML	2	EVA1221	Joy of Engineering-II	3	
+AIML	2	EMA1224	Introduction to Generative AI	2	
+AI	3	EMA2120	Advanced Data Structures	4	
+AI	3	EMA2115	Python Programming	5	
+AI	3	EMA2116	Artificial Intelligence	3	
+AI	3	EMA2117	Computer Organization and Architecture	3	
+AI	3	EMD21X1	Computer Oriented Statistical Methods	3	
+AI	3	EAE2123	Communicative English	1	
+AI	3	EVA2101	Integrated Project - I	1	
+AIML	3	EMA2120	Advanced Data Structures	4	
+AIML	3	EMA2115	Python Programming	5	
+AIML	3	EMA2116	Artificial Intelligence	3	
+AIML	3	EMA2117	Computer Organization and Architecture	3	
+AIML	3	EMD21X1	Computer Oriented Statistical Methods	3	
+AIML	3	EAE2123	Communicative English	1	
+AIML	3	EVA2101	Integrated Project - I	1	
+AI	4	EMA2215	Essentials of Machine Learning	4	
+AI	4	EMA2216	Java Programming	4	
+AI	4	EMA2217	Database Management Systems	4	
+AI	4	EMA2202	Design and Analysis of Algorithms	3	
+AI	4	EMA2102	Discrete Mathematics	3	
+AI	4	ESE2223	Quantitative Aptitude and Reasoning-I	1	
+AI	4	EVA2201	Integrated Project - II	1	
+AIML	4	EMA2215	Essentials of Machine Learning	4	
+AIML	4	EMA2216	Java Programming	4	
+AIML	4	EMA2217	Database Management Systems	4	
+AIML	4	EMA2202	Design and Analysis of Algorithms	3	
+AIML	4	EMA2102	Discrete Mathematics	3	
+AIML	4	ESE2223	Quantitative Aptitude and Reasoning-I	1	
+AIML	4	EVA2201	Integrated Project - II	1	
+AI	5	EMA3180	Deep Learning	4	
+AI	5	EMA3181	Essentials of Web Programming	4	
+AI	5	EMA3182	Foundations of Operating Systems	3	
+AI	5	OE-I	Open Elective I	3	EMDXX01 Entrepreneurship and New Venture Management / EMD4202 Quality Engineering and Management / EMD4209 Intellectual Property / EMD4203 Education for Sustainable Development / ESI3X01 Summer Internship
+AI	5	ESE3101	Problem Solving in Engineering - I	2	
+AI	5	EMI3105	Quantitative Aptitude and Logical Reasoning-II	1	
+AI	5	Choice	Exploratory course	3	EMA3151 Full Stack Development using Java / EMA3152 Competitive Programming-I
+AIML	5	EMA3180	Deep Learning	4	
+AIML	5	EMA3181	Essentials of Web Programming	4	
+AIML	5	EMA3182	Foundations of Operating Systems	3	
+AIML	5	OE-I	Open Elective I	3	EMDXX01 Entrepreneurship and New Venture Management / EMD4202 Quality Engineering and Management / EMD4209 Intellectual Property / EMD4203 Education for Sustainable Development / ESI3X01 Summer Internship
+AIML	5	ESE3101	Problem Solving in Engineering - I	2	
+AIML	5	EMI3105	Quantitative Aptitude and Logical Reasoning-II	1	
+AIML	5	Choice	Exploratory course	3	EMA3151 Full Stack Development using Java / EMA3152 Competitive Programming-I
+AI	6	EMA3280	Natural Language Processing Essentials	4	
+AI	6	EMA3281	Web Development with MERN Stack	5	
+AI	6	PE-I	Professional Elective I	3	EMA3283 Artificial Intelligence in Gaming / EMA3284 Computer Vision / EMA3285 Principles of Computer Networks
+AI	6	PE-II	Professional Elective II	3	EMA3286 Artificial Intelligence in Healthcare / EMA3287 Data Visualization using Tableau / EMA3288 Cryptography
+AI	6	ESE3201	Problem Solving in Engineering - II	2	
+AI	6	EMA3289	Data Analytics using Python	3	
+AIML	6	EMA3280	Natural Language Processing Essentials	4	
+AIML	6	EMA3281	Web Development with MERN Stack	5	
+AIML	6	PE-I	Professional Elective I	3	EMA3283 Artificial Intelligence in Gaming / EMA3284 Computer Vision / EMA3285 Principles of Computer Networks
+AIML	6	PE-II	Professional Elective II	3	EMA3286 Artificial Intelligence in Healthcare / EMA3287 Data Visualization using Tableau / EMA3288 Cryptography
+AIML	6	ESE3201	Problem Solving in Engineering - II	2	
+AIML	6	EMA3289	Data Analytics using Python	3	
+AI	7	EMA4120	Large Language Models	4	
+AI	7	EMA4121	Edge Computing	3	
+AI	7	PE-III	Professional Elective III	3	EMAXX01 Cyber Security and Privacy / EMA4123 Introduction to Internet of Things / EMA4124 Machine Learning for Soil and Crop Management / EMA4125 Foundation for Virtual and Augmented Reality Systems / EMA4126 Responsible and Safe AI Systems
+AI	7	PE-IV	Professional Elective IV	3	EMA4127 Ethical Hacking / EMA4128 Software Testing / EMA4129 Modern Application Development / EMA4130 Quantum Computing / EMAXX02 Privacy and Security in Online Social Media
+AI	7	OE-II	Open Elective II	3	EAE4101 Public Speaking / EMD4204 German - I / EAE3X10 Proficiency Course in French / EMI4201 Industry Elective / ESI4X01 Summer Internship
+AI	7	ESI4101	Industry Oriented Mini Project	2	
+AI	7	EVA4X01	Comprehensive Viva-voce	2	
+AIML	7	EMA4120	Large Language Models	4	
+AIML	7	EMA4121	Edge Computing	3	
+AIML	7	PE-III	Professional Elective III	3	EMAXX01 Cyber Security and Privacy / EMA4123 Introduction to Internet of Things / EMA4124 Machine Learning for Soil and Crop Management / EMA4125 Foundation for Virtual and Augmented Reality Systems / EMA4126 Responsible and Safe AI Systems
+AIML	7	PE-IV	Professional Elective IV	3	EMA4127 Ethical Hacking / EMA4128 Software Testing / EMA4129 Modern Application Development / EMA4130 Quantum Computing / EMAXX02 Privacy and Security in Online Social Media
+AIML	7	OE-II	Open Elective II	3	EAE4101 Public Speaking / EMD4204 German - I / EAE3X10 Proficiency Course in French / EMI4201 Industry Elective / ESI4X01 Summer Internship
+AIML	7	ESI4101	Industry Oriented Mini Project	2	
+AIML	7	EVA4X01	Comprehensive Viva-voce	2	
+AI	8	OE-III	Open Elective III	3	EAEXX07 Technical and Business Communication Skills / EAE4204 Professional English for Success / EAEXX09 Content Writing for Professionals
+AI	8	OE-IV	Open Elective IV	3	EMD4210 Study for Success / EMD4205 Project and Risk Management / EMD4207 Approaches to Critical Thinking
+AI	8	EVA4X02	Technical Seminar	2	
+AI	8	EPR4201	Project Work	12	
+AIML	8	OE-III	Open Elective III	3	EAEXX07 Technical and Business Communication Skills / EAE4204 Professional English for Success / EAEXX09 Content Writing for Professionals
+AIML	8	OE-IV	Open Elective IV	3	EMD4210 Study for Success / EMD4205 Project and Risk Management / EMD4207 Approaches to Critical Thinking
+AIML	8	EVA4X02	Technical Seminar	2	
+AIML	8	EPR4201	Project Work	12	
+ECE	3	EMA2110	Electronic Devices and Circuits	4	
+ECE	3	EMA2118	Electromagnetic Theory and Transmission Lines	4	
+ECE	3	EMA2115	Signals and Systems	4	
+ECE	3	EMA2117	Introduction to Probability Theory and Statistics	3	
+ECE	3	EMA2X19	Programming in Java	4	
+ECE	3	EVA2101	Integrated Project - I	1	
+ECE	4	EMA2216	Analog Communications	4	
+ECE	4	EMA2X02	Discrete Mathematics	3	
+ECE	4	EMA2220	Electronic Circuit Analysis	4	
+ECE	4	EMA2225	Digital Circuits	3	
+ECE	4	EMA2X18	Programming in Python	4	
+ECE	4	EVA2X25	Dynamics of Group Discussion	1	
+ECE	4	EVA21X1	Environmental Studies	0	
+ECE	4	EVA2201	Integrated Project - II	1	
+ECE	5		Digital Signal Processing	4	
+ECE	5		Microprocessors & Microcontrollers and Interfacing	5	
+ECE	5		Pulse and Integrated Circuits	4	
+ECE	5		Linear Control Systems	3	
+ECE	5	OE-I	Open Elective I	3	Introduction to Electric and Hybrid Vehicles / Introduction to Geographic Information System / Operating Systems
+ECE	5		Quantitative Aptitude and Logical Reasoning - I	1	
+ECE	6		VLSI Design	4	
+ECE	6		Digital Communications	3	
+ECE	6		Embedded Systems & IoT	4	
+ECE	6		Project Management	2	
+ECE	6	PE-I	Professional Elective I	3	FPGA Based System Design / RTOS Concepts for Automotive Applications / Computer System Architecture
+ECE	6		Verbal Ability and Critical Reasoning (VACR)	1	
+ECE	6		Quantitative Aptitude and Logical Reasoning - II	1	
+ECE	6		Mini Project	2	
+ECE	7		Antennas and Microwave Engineering	4	
+ECE	7		Cellular and Mobile Communication	4	
+ECE	7	PE-II	Professional Elective II	3	Digital Image Processing / Computer Networks / Low Power VLSI
+ECE	7	PE-III	Professional Elective III	3	Machine Learning and Artificial Neural Networks / Analog VLSI Design / Advanced Communications and Networks / Industry Elective
+ECE	7	PE-IV	Professional Elective IV	3	Introduction to Cyber Security / Optical Communication / Satellite Communication
+ECE	7		Sustainable Development Goals / Professional Ethics	1	
+ECE	7		Summer Internship	2	
+ECE	8	OE-II	Open Elective II	3	German / French / Spanish
+ECE	8	OE-III	Open Elective III	3	Intellectual Property Rights / Introduction to Database Management Systems / Introduction to Deep Learning / Industry Elective
+ECE	8		Technical Seminar / Comprehensive Viva	2	
+ECE	8		Project	12	
+CSE-DS	3	EMA2X02	Discrete Mathematics	3	
+CSE-DS	3	EMA2X15	Python Programming	5	
+CSE-DS	3	EMA2120	Advanced Data Structures	4	
+CSE-DS	3	EMA2119	Fundamentals of Artificial Intelligence	3	
+CSE-DS	3	EMA2125	Computational Statistics	3	
+CSE-DS	3	EAE2126	Soft Skills for Personality Development	1	
+CSE-DS	3	EVA2101	Integrated Project - I	1	
+CSE-DS	4	EMA2202	Design and Analysis of Algorithms	3	
+CSE-DS	4	EMA2X16	Java Programming	4	
+CSE-DS	4	EMA2217	Database Management Systems	4	
+CSE-DS	4	EMA2218	Principles of Data Science	4	
+CSE-DS	4	EMA2X17	Computer Organization and Architecture	3	
+CSE-DS	4	ESE2X23	Quantitative Aptitude and Logical Reasoning - I	1	
+CSE-DS	4	EVA2201	Integrated Project - II	1	
+CSE-DS	5	EMA3111	Operating System Concepts	3	
+CSE-DS	5	EMA3112	Machine Learning	4	
+CSE-DS	5	EMA3113	Web Programming	3	
+CSE-DS	5	OE-I	Open Elective I	3	EMA3114 Disaster Preparedness and Planning / EAE3102 Introduction to Japanese Language and Culture / EAE3103 English for Placement Tests / EMD4204 German - I / ESI3X01 Summer Internship
+CSE-DS	5	EMA3115	Data Visualization	1	
+CSE-DS	5	EMI3105	Quantitative Aptitude and Logical Reasoning - II	1	
+CSE-DS	5	Choice	Practical course	3	EMA3151 Full Stack Development Using Java / EMA3152 Competitive Programming - I
+CSE-DS	5	ESE3101	Problem Solving in Engineering - I	2	
+CSE-DS	6	EMA3225	Software Design and Engineering	3	
+CSE-DS	6	EMA3226	Computer Networking	3	
+CSE-DS	6	EMA3227	Introduction to Natural Language Processing	3	
+CSE-DS	6	PE-I	Professional Elective I	3	EMA3228 R Programming / EMA3229 Internet of Things and Applications / EMA3230 Applied Generative AI / EMA3231 Network Security
+CSE-DS	6	PE-II	Professional Elective II	2	EMA3232 Cloud Computing / EMA3233 Fundamentals of User Interface Design / EMA3234 Data Engineering / EMA3235 Information Retrieval System
+CSE-DS	6	EMI3205	Quantitative Aptitude and Logical Reasoning - III	1	
+CSE-DS	6	EMA3236	Applied Data Science using Python	3	
+CSE-DS	6	ESE3201	Problem Solving in Engineering - II	2	
+CSE-DS	7	EMA4110	Big Data Analytics	4	
+CSE-DS	7	EMA4111	Essentials of Deep Learning	3	
+CSE-DS	7	PE-III	Professional Elective III	3	EMAXX20 Software Project Management / EMA4113 Distributed Systems / EMA4114 Principles of Quantum Computing / EMA4115 Blockchain Technology
+CSE-DS	7	PE-IV	Professional Elective IV	3	EMA4116 Mobile Application Development / EMA4117 Distributed Databases / EMA4118 Software Testing Methodologies / EMA4119 Foundations of Transformer Model
+CSE-DS	7	EMDXX01	Entrepreneurship and New Venture Management	3	
+CSE-DS	7	EVA4X01	Comprehensive Viva-voce	2	
+CSE-DS	7	ESI4101	Industry Oriented Mini Project	2	
+CSE-DS	8	OE-II	Open Elective II	3	EVA4201 Sustainability in Engineering Practices / EAE4204 Professional English for Success / EVA4203 Philosophy and Critical Thinking / EMI4205 Renewable and Sustainable Energy / EMI4201 Industry Elective
+CSE-DS	8	OE-III	Open Elective III	3	EMD4206 Personality Development and Life Skills / EMD4201 Green Technologies / EMD4202 Quality Engineering and Management / EMD4211 Road Safety and Engineering / EMI4202 Industry Elective
+CSE-DS	8	EVA4X02	Technical Seminar	2	
+CSE-DS	8	EPR4201	Project Work	12	
+ECM	3	EMD2X01	Computer Oriented Statistical Methods	3	
+ECM	3	EMA2110	Electronic Devices and Circuits	4	
+ECM	3	EMA2X19	Programming in Java	4	
+ECM	3	EMA2114	Computer System Architecture	3	
+ECM	3	EMA2120	Advanced Data Structures	4	
+ECM	3	EVA2101	Integrated Project - I	1	
+ECM	3	ESE2X23	Quantitative Aptitude and Logical Reasoning - I	1	
+ECM	3	EVA21X1	Environmental Studies	0	
+ECM	4	EMA2X18	Programming in Python	4	
+ECM	4	EMA2217	Database Management Systems	4	
+ECM	4	EMA2225	Digital Circuits	3	
+ECM	4	EMA2226	Analog Circuit Analysis	3	
+ECM	4	EMA2X02	Discrete Mathematics	3	
+ECM	4	EVA2X25	Dynamics of Group Discussion	1	
+ECM	4	ESE2X24	Quantitative Aptitude and Logical Reasoning - II	1	
+ECM	4	EVA2201	Integrated Project - II	1	
+ECM	5		Software Engineering	4	
+ECM	5		Operating Systems	3	
+ECM	5		Data Communications and Computer Networks	5	
+ECM	5		Integrated Circuits and Applications	4	
+ECM	5	PE-I	Professional Elective I	3	Introduction to Cyber Security / RTOS for Automotive Applications / Data Science and Analytics
+ECM	5		Verbal Ability and Critical Reasoning (VACR)	1	
+ECM	6		VLSI Design	4	
+ECM	6		Design Analysis and Algorithms	3	
+ECM	6		Web Technologies	4	
+ECM	6		Embedded Systems	4	
+ECM	6	OE-I	Open Elective I	3	Project Management / Introduction to Electric and Hybrid Vehicles / Introduction to Communication System
+ECM	6		Mini Project	2	
+ECM	6		Gender Sensitization	0	
+ECM	7		IoT and its Applications	4	
+ECM	7		Machine Learning	4	
+ECM	7	PE-II	Professional Elective II	3	FPGA Based System Design / CAD for VLSI Circuits / Wireless Sensor Networks
+ECM	7	PE-III	Professional Elective III	3	Analog IC Design / Low Power VLSI Design / Linear Control Systems / Industry Elective
+ECM	7	PE-IV	Professional Elective IV	4	Blockchain Technology / Mobile Application Development / Fundamentals of Cloud Computing
+ECM	7		Summer Internship	2	
+ECM	8	OE-II	Open Elective II	3	German / French / Spanish
+ECM	8	OE-III	Open Elective III	3	Intellectual Property Rights / Introduction to Database Management Systems / Introduction to Deep Learning / Industry Elective
+ECM	8		Technical Seminar / Comprehensive Viva	2	
+ECM	8		Project	12	
+CSE	1		Linear Algebra and Calculus		
+CSE	1		Programming in C		
+CSE	1		Engineering Physics		
+CSE	1		Empowering with English Language Skills		
+ECE	1		Linear Algebra and Calculus		
+ECE	1		Programming in C		
+ECE	1		Engineering Physics		
+ECE	1		Energy, Environment and Sustainability		
+ECE	1		Empowering with English Language Skills		
+ECM	1		Linear Algebra and Calculus		
+ECM	1		Programming in C		
+ECM	1		Engineering Physics		
+ECM	1		Energy, Environment and Sustainability		
+ECM	1		Empowering with English Language Skills		
+CSE-DS	1		Linear Algebra and Calculus		
+CSE-DS	1		Programming in C		
+CSE-DS	1		Engineering Physics or Chemistry (admission year dependent)		
+CSE-DS	1		Basic Electrical and Electronics Engineering		
+CE	1		Linear Algebra and Calculus		
+CE	1		Programming in C		
+CE	1		Engineering Mechanics - I		
+CE	1		Engineering Chemistry		
+CE	1		Basic Electrical and Electronics Engineering		
+EEE	1		Linear Algebra and Calculus		
+EEE	1		Programming in C		
+EEE	1		Energy, Environment and Sustainability		
+EEE	1		Engineering Chemistry		
+EEE	1		Basic Electrical and Electronics Engineering		
+ME	1		Linear Algebra and Calculus		
+ME	1		Programming in C		
+ME	1		Engineering Mechanics		
+ME	1		Engineering Chemistry		
+ME	1		Empowering with English Language Skills		
+IT	1		Linear Algebra and Calculus		
+IT	1		Programming in C		
+IT	1		Engineering Chemistry		
+IT	1		Basic Electrical and Electronics Engineering		
+CSE-CS	1		Linear Algebra and Calculus		
+CSE-CS	1		Programming in C		
+CSE-CS	1		Engineering Chemistry		
+CSE-CS	1		Basic Electrical and Electronics Engineering		
+CSE	2		Data Structures		
+CSE	2		Ordinary Differential Equations and Vector Calculus		
+CSE	2		Engineering Chemistry		
+CSE	2		Basic Electrical and Electronics Engineering		
+ECE	2		Data Structures		
+ECE	2		Ordinary Differential Equations and Vector Calculus		
+ECE	2		Engineering Chemistry		
+ECE	2		Basic Electrical and Electronics Engineering		
+CSE-CS	2		Data Structures		
+CSE-CS	2		Ordinary Differential Equations and Numerical Techniques		
+CSE-CS	2		Engineering Physics		
+CSE-CS	2		Empowering with English Language Skills		
+IT	2		Data Structures		
+IT	2		Ordinary Differential Equations and Numerical Techniques		
+IT	2		Engineering Physics		
+IT	2		Empowering with English Language Skills		
+CSE-DS	2		Data Structures		
+CSE-DS	2		Ordinary Differential Equations and Numerical Techniques		
+CSE-DS	2		Engineering Chemistry or Physics (admission year dependent)		
+CSE-DS	2		Statistical Foundations for Data Science		
+CSE-DS	2		Empowering with English Language Skills		
+CE	2		Data Structures		
+CE	2		Ordinary Differential Equations and Vector Calculus		
+CE	2		Engineering Physics		
+CE	2		Engineering Mechanics - II		
+CE	2		Empowering with English Language Skills		
+EEE	2		Data Structures		
+EEE	2		Ordinary Differential Equations and Vector Calculus		
+EEE	2		Engineering Physics		
+EEE	2		Electrical Circuits		
+EEE	2		Empowering with English Language Skills		
+ME	2		Data Structures		
+ME	2		Ordinary Differential Equations and Vector Calculus		
+ME	2		Engineering Physics		
+ME	2		Basic Electrical and Electronics Engineering		
+CSE	3		Programming in Java		
+CSE	3		Discrete Mathematics		
+CSE	3		Computer Organization and Architecture		
+CSE	3		Foundations of Software Engineering		
+CSE	3		Advanced Data Structures		
+CE	3		Numerical Methods and Partial Differential Equations		
+CE	3		Surveying and Geomatics		
+CE	3		Strength of Materials - I		
+CE	3		Building Planning and Construction Materials		
+CE	3		Fluid Mechanics		
+EEE	3		Numerical Techniques and Complex Variables		
+EEE	3		Network Theory		
+EEE	3		Electronic Devices and Circuits		
+EEE	3		Electrical Machines - I		
+EEE	3		Essentials of Python Programming		
+ME	3		Principles of Mechanisms		
+ME	3		Mechanics of Solids		
+ME	3		Materials Engineering		
+ME	3		Thermodynamics		
+ME	3		Essentials of Python Programming		
+IT	3		Data Structures and Algorithms		
+IT	3		Discrete Mathematics		
+IT	3		Computer Organization		
+IT	3		Computer Oriented Statistical Methods		
+IT	3		Object Oriented Programming through Java		
+CSE-CS	3		Data Structures and Algorithms		
+CSE-CS	3		Discrete Mathematics		
+CSE-CS	3		Computer Organization		
+CSE-CS	3		Computer Oriented Statistical Methods		
+CSE-CS	3		Object Oriented Programming through Java		
+ME	4		Manufacturing Processes		
+ME	4		Applied Thermodynamics - I		
+ME	4		Fluid Mechanics & Hydraulic Machines		
+ME	4		Numerical Methods and Partial Differential Equations		
+ME	4		Essentials of Java Programming		
+CSE	4		Computer Oriented Statistical Methods		
+CSE	4		Fundamentals of Computer Algorithms		
+CSE	4		Database Management Systems		
+CSE	4		Programming in Python or Java (cohort dependent)		
+CSE	4		Web Technologies		
+CSE-CS	4		Computer Networks		
+CSE-CS	4		Operating Systems		
+CSE-CS	4		Fundamentals of Cyber Security		
+CSE-CS	4		Database Systems		
+CSE-CS	4		Advanced Java Programming		
+IT	4		Design and Analysis of Algorithms		
+IT	4		Operating Systems		
+IT	4		Software Engineering		
+IT	4		Database Systems		
+IT	4		Advanced Java Programming		
+CE	4		Strength of Materials - II		
+CE	4		Concrete Technology		
+CE	4		Hydraulic Engineering		
+CE	4		Essentials of Python Programming		
+CE	4		Essential English and Employability Skills or Entrepreneurship Development		
+EEE	4		Power Systems - I		
+EEE	4		Electrical Machines - II		
+EEE	4		Electromagnetic Fields		
+EEE	4		Linear Control Systems		
+EEE	4		Essentials of Java Programming		

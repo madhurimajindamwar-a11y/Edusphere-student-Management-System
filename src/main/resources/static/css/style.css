@@ -1138,3 +1138,17 @@ button {
     border-radius: 20px;
     transition: width 0.5s ease;
 }
+.plan-bar {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap;
+    gap:14px; padding:18px 20px; border:1px solid #ded9fc; border-radius:16px;
+    margin:0 0 22px; background:#f0eeff; color:#33287d; font-size:14px;}
+.plan-bar p {font-size:13px;color:#514e71;margin-top:5px;line-height:1.55}
+.plan-bar label {display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.plan-bar select {font:inherit;background:white;border:1px solid #cdc6ea;padding:9px;border-radius:9px;color:inherit}
+.course-card.choice-card {border-top:4px solid var(--primary)}
+.choice-card p {color:#5343ba;font-weight:600}
+.choice-list {padding:0;list-style:none;margin-top:12px}
+.choice-list li {padding:12px;background:#f2f1fc;border-radius:10px;margin:7px 0;font-size:14px}
+.course-card:focus-visible {outline:3px solid var(--primary)}
+.plan-bar > div {flex:1 1 320px}
+
+.course-icon {font-weight:700;font-variant-numeric:tabular-nums;font-size:18px}

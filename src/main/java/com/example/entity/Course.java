@@ -34,4 +34,7 @@ public class Course {
     @JoinColumn(name = "branch_id", nullable = false)
     private Branch branch;
 
+    @Transient
+    private java.util.List<String> options = java.util.List.of();
+
 }

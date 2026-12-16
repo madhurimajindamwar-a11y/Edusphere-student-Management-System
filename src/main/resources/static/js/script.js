@@ -59,6 +59,7 @@ get("registerForm").addEventListener("submit", async e => {
         email: get("regEmail").value.trim(),
         password: get("regPassword").value,
         branchCode: get("regBranch").value,
+        regulation: get("regPlan").value,
         semester: Number(get("regSemester").value)
     };
 
@@ -246,11 +247,23 @@ async function loadDashboard() {
 
         get("totalCourses").textContent = courses.length;
 
-        get("totalCredits").textContent =
-            courses.reduce(
-                (total, course) => total + course.credits,
-                0
-            );
+        get("courseSearch").value = "";
+        get("planSelect").value = student.regulation || "AUTO";
+        const au = student.effectiveRegulation === "R24";
+        const incomplete = courses.some(c => c.credits == null);
+        const total = creditTotal(courses);
+        const groups = courses.filter(c => c.options?.length).length;
+        get("totalCredits").textContent = total ?? "—";
+        get("planSummary").textContent = [
+            au ? "AU R24" : "Existing courses", student.branch.branchCode,
+            "Semester " + student.semester, total == null ? "Credits pending" : total + " credits",
+            groups ? groups + (groups === 1 ? " choice group" : " choice groups") : ""
+        ].filter(Boolean).join("  ·  ");
+        get("planNote").textContent = !au ? "If your syllabus follows R24, choose AU R24." :
+            !courses.length ? "No verified R24 list for this semester yet. You can still view existing courses." :
+            incomplete ? "Exam subjects only. Labs, course codes and credit totals await the full syllabus." :
+            groups ? "Choose one subject per group. Each group counts once toward your total." :
+            "Credits include practical and project work.";
 
         get("currentDate").textContent =
             new Date().toLocaleDateString("en-IN", {
@@ -275,20 +288,31 @@ async function loadDashboard() {
 // DISPLAY COURSE CARDS
 // ================================
 
+function creditTotal(rows) {
+    return !rows.length || rows.some(c => c.credits == null) ? null :
+        rows.reduce((sum,c) => sum + c.credits, 0);
+}
+
+get("planSelect").addEventListener("change", async event => {
+    const select = event.target;
+    select.disabled = true;
+    try {
+        const res = await fetch(API + "/students/regulation?value=" + encodeURIComponent(select.value), {
+            method: "PUT", headers: {Authorization: "Bearer " + token}
+        });
+        if (res.status === 401) return logout();
+        if (!res.ok) throw Error();
+        await loadDashboard();
+    } catch {
+        get("planNote").textContent = "Could not save. Refresh and try again.";
+    } finally { select.disabled = false; }
+});
+
 function displayCourses(courses) {
 
     const container = get("courseContainer");
 
     container.replaceChildren();
-
-    const icons = [
-        "fa-wave-square",
-        "fa-microchip",
-        "fa-tower-broadcast",
-        "fa-memory",
-        "fa-satellite-dish",
-        "fa-laptop-code"
-    ];
 
     if (courses.length === 0) {
 
@@ -297,20 +321,22 @@ function displayCourses(courses) {
         return;
     }
 
-    courses.forEach((course, index) => {
+    courses.forEach(course => {
 
         const card = document.createElement("div");
 
         card.className = "course-card";
+        card.dataset.courseId = String(course.id);
+        card.tabIndex = 0;
+        card.setAttribute("role", "button");
+        card.onkeydown = e => {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); card.click(); }
+        };
 
         card.innerHTML = `
             <div class="course-top">
 
-                <div class="course-icon">
-                    <i class="fa-solid
-                        ${icons[index % icons.length]}">
-                    </i>
-                </div>
+                <div class="course-icon" aria-hidden="true">${String(allCourses.indexOf(course)+1).padStart(2, "0")}</div>
 
                 <span class="course-code"></span>
 
@@ -336,19 +362,21 @@ function displayCourses(courses) {
         `;
 
         card.querySelector(".course-code").textContent =
-            course.courseCode;
+            course.courseCode || "Code pending";
 
         card.querySelector("h3").textContent =
             course.courseName;
 
         card.querySelector("p").textContent =
-            course.description;
+            course.options?.length ? course.description + " · View options" :
+                course.description === "AU R24" ? "Semester course" : course.description;
+        if (course.options?.length) card.classList.add("choice-card");
 
         card.querySelector(".course-semester").textContent =
             "Semester " + course.semester;
 
         card.querySelector(".course-credits").textContent =
-            course.credits + " Credits";
+            course.credits == null ? "Credits pending" : course.credits + (course.credits === 1 ? " credit" : " credits");
 
         container.appendChild(card);
 
@@ -410,7 +438,8 @@ get("courseSearch").addEventListener("input", e => {
 
         course.courseName.toLowerCase().includes(search) ||
 
-        course.courseCode.toLowerCase().includes(search)
+        (course.courseCode || "").toLowerCase().includes(search) ||
+        course.options?.some(o => o.toLowerCase().includes(search))
     );
 
     displayCourses(filteredCourses);
@@ -567,19 +596,8 @@ function showCredits() {
 
     openPopup("Credit Breakdown");
 
-    let total = 0;
-
-    allCourses.forEach(course => {
-
-        addDetail(
-            course.courseName,
-            course.credits + " Credits"
-        );
-
-        total += course.credits;
-    });
-
-    addDetail("Total Credits", total);
+    allCourses.forEach(c => addDetail(c.courseName, c.credits ?? "Pending"));
+    addDetail("Total Credits", creditTotal(allCourses) ?? "Pending");
 }
 
 // OPEN INDIVIDUAL COURSE
@@ -587,12 +605,25 @@ function openCourse(course) {
 
     openPopup(course.courseName);
 
-    addDetail("Course Code", course.courseCode);
+    addDetail(course.options?.length ? "Group" : "Course Code", course.courseCode || "Pending");
     addDetail("Semester", course.semester);
-    addDetail("Credits", course.credits);
+    addDetail("Credits", course.credits ?? "Pending");
     addDetail("Branch", course.branch.branchCode);
 
-    const units = syllabus[course.courseCode];
+    if (course.options?.length) {
+        const title = document.createElement("h3");
+        title.textContent = "Choose one subject";
+        const list = document.createElement("ul");
+        list.className = "choice-list";
+        for (const option of course.options) {
+            const li = document.createElement("li");
+            li.textContent = option;
+            list.appendChild(li);
+        }
+        popup.append(title, list);
+        return;
+    }
+    const units = course.id < 0 ? null : syllabus[course.courseCode];
 
     if (!units) {
 
@@ -705,11 +736,7 @@ get("courseContainer").addEventListener("click", event => {
 
     if (!card) return;
 
-    const code = card.querySelector(".course-code").textContent;
-
-    const course = allCourses.find(
-        item => item.courseCode === code
-    );
+    const course = allCourses.find(item => String(item.id) === card.dataset.courseId);
 
     if (course) {
         openCourse(course);

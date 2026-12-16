@@ -72,6 +72,7 @@ public class StudentService {
 
         student.setSemester(request.getSemester());
         student.setBranch(branch);
+        student.setRegulation(request.getRegulation());
         student.setRole("STUDENT");
 
         studentRepository.save(student);

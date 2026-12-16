@@ -31,6 +31,9 @@ public class CourseService {
                     )
                 );
 
+        if ("R24".equals(student.getEffectiveRegulation())) {
+            return AuR24.courses(student);
+        }
         return courseRepository.findByBranchIdAndSemester(
                 student.getBranch().getId(),
                 student.getSemester()
